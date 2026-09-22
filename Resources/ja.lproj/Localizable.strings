@@ -1,0 +1,43 @@
+/* Save battery - Japanese */
+
+"menu.status.charging" = "バッテリー: %ld%%(充電中)";
+"menu.status.charged" = "バッテリー: %ld%%(満充電)";
+"menu.status.pluggedIn" = "バッテリー: %ld%%(電源接続)";
+"menu.status.onBattery" = "バッテリー: %ld%%(バッテリー駆動)";
+"menu.status.percent" = "バッテリー: %ld%%";
+"menu.status.unavailable" = "バッテリー状態を取得できません";
+
+"menu.backendLine" = "制御方式: %@";
+"menu.currentLimit" = "現在の充電上限: %ld%%";
+
+"menu.chargeLimit" = "充電上限";
+"menu.limitPercent" = "%ld%%";
+"menu.chargeToFull" = "今すぐ100%まで充電";
+"menu.diagnostics" = "診断…";
+"menu.setup" = "セットアップガイド…";
+"menu.launchAtLogin" = "ログイン時に起動";
+"menu.quit" = "Save battery を終了";
+
+"backend.shortcuts" = "ネイティブ充電上限(Shortcuts経由)";
+"backend.readOnly" = "監視のみ(制御は利用不可)";
+
+"diag.title" = "Save battery 診断";
+"diag.header" = "システムとバックエンドの状態(問題報告時にコピーしてください)";
+"diag.copy" = "クリップボードにコピー";
+"diag.copied" = "コピーしました";
+"diag.refresh" = "更新";
+
+"guide.title" = "セットアップガイド";
+"guide.body" = "充電上限の変更には、macOS標準のショートカット(Shortcuts)を利用します。macOS 26.4以降に含まれる「バッテリー充電上限を設定」アクションはApple自身によって権限保護されているため、このアプリは特権を持たず安全に動作します。\n\n【ショートカットの作成手順】\n1. ショートカットアプリを開き、新規ショートカットを作成します(名前は例: Save Battery)\n2. アクション検索で「バッテリー充電上限を設定」を追加します\n3. ショートカットの詳細(i)画面で「入力を受け取る: テキスト」を有効にします\n4. アクションの「充電上限」パラメータに、変数として「ショートカット入力」を挿入します(テキスト→数値の変換を求められたら許可)\n5. 変数挿入がうまく動かない場合は、代替として「もし」アクションで入力値を判定し、80/85/90/95/100の5分岐でそれぞれ固定値を設定する構成でも動作します\n\n作成後、下のフィールドにショートカット名を入力して保存すると、このアプリがそのショートカットを検出して充電上限を制御できるようになります。\n\n補足: 初回実行時にmacOSから確認が表示された場合は、ショートカットの実行を許可してください。ショートカットアプリの「設定 > 詳細」で「コマンドラインから実行を許可」が有効になっている必要がある場合があります。";
+"guide.shortcutName" = "ショートカット名:";
+"guide.saveName" = "保存";
+"guide.openShortcuts" = "ショートカットアプリを開く";
+
+"error.title" = "Save battery";
+"button.ok" = "OK";
+"error.controlUnavailable" = "現在のバックエンドでは充電上限を制御できません。診断で状態を確認してください。";
+"error.verificationFailed" = "充電上限の変更がOSに反映されませんでした。しばらく待ってから再試行してください。";
+"error.notSupported" = "この機能は利用できません: %@";
+"error.processTimedOut" = "処理がタイムアウトしました。システムが一時的に混み合っている可能性があります。";
+"error.processLaunchFailed" = "外部ツールの起動に失敗しました: %@";
+"error.processFailed" = "外部ツールがエラーを返しました(コード %ld): %@";

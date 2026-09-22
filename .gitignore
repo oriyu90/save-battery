@@ -1,0 +1,17 @@
+# Build artifacts
+.build/
+build/
+dist/
+Resources/AppIcon.iconset/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp

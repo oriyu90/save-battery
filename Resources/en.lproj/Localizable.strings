@@ -1,0 +1,43 @@
+/* Save battery - English */
+
+"menu.status.charging" = "Battery: %ld%% (charging)";
+"menu.status.charged" = "Battery: %ld%% (fully charged)";
+"menu.status.pluggedIn" = "Battery: %ld%% (plugged in)";
+"menu.status.onBattery" = "Battery: %ld%% (on battery)";
+"menu.status.percent" = "Battery: %ld%%";
+"menu.status.unavailable" = "Battery status unavailable";
+
+"menu.backendLine" = "Control backend: %@";
+"menu.currentLimit" = "Current charge limit: %ld%%";
+
+"menu.chargeLimit" = "Charge Limit";
+"menu.limitPercent" = "%ld%%";
+"menu.chargeToFull" = "Charge to 100% now";
+"menu.diagnostics" = "Diagnostics…";
+"menu.setup" = "Setup Guide…";
+"menu.launchAtLogin" = "Launch at Login";
+"menu.quit" = "Quit Save battery";
+
+"backend.shortcuts" = "Native charge limit (via Shortcuts)";
+"backend.readOnly" = "Read-only (control unavailable)";
+
+"diag.title" = "Save battery Diagnostics";
+"diag.header" = "System and backend state (copy this when reporting an issue)";
+"diag.copy" = "Copy to Clipboard";
+"diag.copied" = "Copied";
+"diag.refresh" = "Refresh";
+
+"guide.title" = "Setup Guide";
+"guide.body" = "Save battery changes the charge limit through the standard macOS Shortcuts app. The built-in \"Set Battery Charge Limit\" action included with macOS 26.4+ is entitlement-protected by Apple itself, so this app can work safely without any privileged helper.\n\n[Creating the shortcut]\n1. Open the Shortcuts app and create a new shortcut (for example: Save Battery)\n2. Add the \"Set Battery Charge Limit\" action from the action search\n3. In the shortcut's details (i) screen, enable \"Receive: Text\" input\n4. Insert the \"Shortcut Input\" variable into the action's \"Charge Limit\" parameter (allow the text-to-number conversion when prompted)\n5. If the variable insertion does not work, an \"If\" action with five fixed branches (80/85/90/95/100) reading the input also works\n\nAfter creating the shortcut, enter its name in the field below and save. The app will then detect the shortcut and control the charge limit through it.\n\nNote: If macOS asks for confirmation on first run, allow running the shortcut. Depending on your setup, \"Allow Running from Command Line\" may need to be enabled in Shortcuts > Settings > Advanced.";
+"guide.shortcutName" = "Shortcut name:";
+"guide.saveName" = "Save";
+"guide.openShortcuts" = "Open Shortcuts App";
+
+"error.title" = "Save battery";
+"button.ok" = "OK";
+"error.controlUnavailable" = "The current backend cannot control the charge limit. Check the diagnostics window for details.";
+"error.verificationFailed" = "The charge limit change was not reflected by the system. Please wait a moment and try again.";
+"error.notSupported" = "This feature is not available: %@";
+"error.processTimedOut" = "The operation timed out. The system may be temporarily busy.";
+"error.processLaunchFailed" = "Failed to launch external tool: %@";
+"error.processFailed" = "External tool returned an error (code %ld): %@";
