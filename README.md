@@ -4,9 +4,9 @@
 
 A lightweight, menu-bar resident battery utility for macOS 27 (Golden Gate) / macOS 26.4+. It monitors battery state and drives Apple's native charge limit — in a single unprivileged process.
 
-- **Author / 著作者:** Yuki_Orita ([Studio RIZI](https://studio-rizi.pages.dev/))
+- **Author / 著作者:** Yuki_Orita ([Studio RIZI](https://yukiorita.pages.dev/))
 - **License:** MIT
-- **紹介サイト / Website:** https://studio-rizi.pages.dev/projects/save-battery/
+- **紹介サイト / Website:** https://yukiorita.pages.dev/projects/save-battery/
 - **Issues:** [GitHub Issues](https://github.com/oriyu90/save-battery/issues)
 
 ---

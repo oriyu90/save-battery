@@ -112,9 +112,9 @@ macOS 26.4未満は `LSMinimumSystemVersion` でインストール不可とし�
 2. **Release**: ad-hoc署名(`codesign --sign -`)のDMGを添付。未公証である旨を明記
 3. **README**: Author Yuki_Orita / MITライセンス / 上流プロジェクトへの謝辞と相違点
 4. **保守メモ**: `save-battery.md`(リポジトリ直下、公開物に出さない事項)
-5. **紹介サイト**: `oriyu90/studio-rizi` の `website/projects/save-battery/` に
+5. **紹介サイト**: `oriyu90/yukiorita` の `website/projects/save-battery/` に
    日英中葡4言語で作成し、`npm run build && npm run validate && npm run count-files` を通す
-6. **Cloudflare Pages**: `studio-rizi` の main push で自動デプロイ
+6. **Cloudflare Pages**: `yukiorita` の main push で自動デプロイ
 
 ## 8. リリース後のロードマップ(保守メモに記載)
 

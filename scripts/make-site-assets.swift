@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-// Generates the studio-rizi project site assets (icons + OG image).
+// Generates the yukiorita project site assets (icons + OG image).
 // Usage: swift scripts/make-site-assets.swift <output-dir>
 
 import Foundation

@@ -45,6 +45,6 @@
 
 ## 紹介サイト
 
-- `oriyu90/studio-rizi` の `website/projects/save-battery/`(4言語)
+- `oriyu90/yukiorita` の `website/projects/save-battery/`(4言語)
 - slug: `save-battery`(変更禁止)
-- 更新時は `npm run build && npm run validate && npm run count-files` を studio-rizi ルートで実行してからpush
+- 更新時は `npm run build && npm run validate && npm run count-files` を yukiorita ルートで実行してからpush
